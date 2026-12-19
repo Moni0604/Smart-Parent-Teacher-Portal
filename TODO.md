@@ -1,0 +1,2 @@
+- [ ] Add inline form row in templates/admin/manage_students.html for inserting new student data
+- [ ] Modify routes/admin_routes.py to handle POST request for adding student from manage_students page
